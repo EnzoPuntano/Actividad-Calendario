@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendario</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="page-wrapper">
+
+        <!-- Encabezado del calendario -->
+        <h1 class="title">Calendario</h1>
+
+        <!-- Contenedor principal del calendario -->
+        <div class="calendar">
+
+            <!-- Información del mes y año -->
+            <div class="calendar__info">
+                <!-- Botón para ir al mes anterior -->
+                <div class="calendar__prev" id="prev-month">&#9664;</div>
+                <!-- Mostrar el mes actual -->
+                <div class="calendar__month" id="month">Marzo</div>
+                <!-- Mostrar el año actual -->
+                <div class="calendar__year" id="year">2026</div>
+                <!-- Botón para ir al mes siguiente -->
+                <div class="calendar__next" id="next-month">&#9654;</div>
+            </div>
+
+            <!-- Días de la semana -->
+            <div class="calendar-week">
+                <!-- Lunes -->
+                <div class="calendar__day calendar__item">Lunes</div>
+                <!-- Martes -->
+                <div class="calendar__day calendar__item">Martes</div>
+                <!-- Miércoles -->
+                <div class="calendar__day calendar__item">Miércoles</div>
+                <!-- Jueves -->
+                <div class="calendar__day calendar__item">Jueves</div>
+                <!-- Viernes -->
+                <div class="calendar__day calendar__item">Viernes</div>
+                <!-- Sábado -->
+                <div class="calendar__day calendar__item">Sábado</div>
+                <!-- Domingo -->
+                <div class="calendar__day calendar__item">Domingo</div>
+            </div>
+
+            <!-- Grilla de días del mes (generada por JS) -->
+            <div class="calendar-grid" id="calendar-grid"></div>
+
+            <!-- Leyenda -->
+            <div class="calendar__legend">
+                <div class="legend__item">
+                    <span class="legend__dot legend__dot--today"></span>
+                    <span>Hoy</span>
+                </div>
+                <div class="legend__item">
+                    <span class="legend__dot legend__dot--holiday"></span>
+                    <span>Feriado nacional</span>
+                </div>
+                <div class="legend__item">
+                    <span class="legend__dot legend__dot--holiday-movil"></span>
+                    <span>Feriado inamovible</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Tooltip para feriados -->
+        <div class="tooltip" id="tooltip"></div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
